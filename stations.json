@@ -107,8 +107,10 @@
       "favorite": false,
       "type": "Internet",
       "genres": [
+        "80s",
         "Hair Metal",
         "Hard Rock",
+        "Metal",
         "Rock"
       ],
       "visible": true
@@ -146,6 +148,8 @@
       "favorite": false,
       "type": "Internet",
       "genres": [
+        "Hard Rock",
+        "Metal",
         "Rock"
       ],
       "visible": true
@@ -211,7 +215,11 @@
       "favorite": false,
       "type": "Internet",
       "genres": [
-        "80s"
+        "80s",
+        "Hair Metal",
+        "Hard Rock",
+        "Metal",
+        "Rock"
       ],
       "visible": true
     },
@@ -1702,6 +1710,7 @@
       "type": "Internet",
       "genres": [
         "Country",
+        "Country Rock",
         "Rock"
       ],
       "visible": true
@@ -1946,6 +1955,10 @@
       "favorite": true,
       "type": "Internet",
       "genres": [
+        "70s",
+        "80s",
+        "90s",
+        "2000s",
         "Grunge",
         "Alternative",
         "Rock"
@@ -2061,7 +2074,9 @@
       "type": "Internet",
       "genres": [
         "80s",
-        "Pop"
+        "Pop",
+        "Hair Metal",
+        "Classic Hits"
       ],
       "visible": true
     },
@@ -2073,7 +2088,10 @@
       "favorite": true,
       "type": "Internet",
       "genres": [
-        "80s"
+        "80s",
+        "Pop",
+        "Rock",
+        "Classic Hits"
       ],
       "visible": true
     },
@@ -2123,8 +2141,10 @@
       "favorite": true,
       "type": "Internet",
       "genres": [
+        "80s",
         "Hair Metal",
         "Hard Rock",
+        "Metal",
         "Rock"
       ],
       "visible": true
@@ -2214,6 +2234,7 @@
       "favorite": true,
       "type": "Internet",
       "genres": [
+        "90s",
         "Grunge",
         "Alternative",
         "Rock"
@@ -2421,7 +2442,8 @@
       "favorite": false,
       "type": "On Air",
       "genres": [
-        "Pop"
+        "Pop",
+        "Dance"
       ],
       "visible": true
     },
@@ -2494,7 +2516,8 @@
       "favorite": true,
       "type": "On Air",
       "genres": [
-        "Hip-Hop/Rap"
+        "Hip-Hop/Rap",
+        "Old School"
       ],
       "visible": true
     },
@@ -2671,7 +2694,8 @@
       "favorite": false,
       "type": "On Air",
       "genres": [
-        "Classic Rock",
+        "Alternative",
+        "Hard Rock",
         "Rock"
       ],
       "visible": true
@@ -3001,6 +3025,7 @@
       "favorite": false,
       "type": "Internet",
       "genres": [
+        "90s",
         "Alternative",
         "Rock"
       ],
@@ -3057,9 +3082,12 @@
       "type": "Internet",
       "genres": [
         "80s",
-        "Pop",
-        "Rock",
-        "New Wave"
+        "90s",
+        "Alternative",
+        "Grunge",
+        "Indie",
+        "New Wave",
+        "Rock"
       ],
       "visible": true
     },
@@ -3087,7 +3115,11 @@
       "genres": [
         "Alternative",
         "Indie",
-        "Rock"
+        "Rock",
+        "Metal",
+        "Punk",
+        "Grunge",
+        "Hard Rock"
       ],
       "visible": true
     },
@@ -3248,7 +3280,8 @@
       "favorite": false,
       "type": "Internet",
       "genres": [
-        "Hip-Hop/Rap"
+        "Hip-Hop/Rap",
+        "Old School"
       ],
       "visible": true
     },
@@ -3442,7 +3475,10 @@
         "70s",
         "Psychedelic Rock",
         "Classic Rock",
-        "Rock"
+        "Rock",
+        "New Wave",
+        "Indie",
+        "Blues"
       ],
       "visible": true
     },
@@ -3482,7 +3518,11 @@
       "favorite": true,
       "type": "Internet",
       "genres": [
-        "Country"
+        "Country",
+        "60s",
+        "70s",
+        "80s",
+        "90s"
       ],
       "visible": true
     },
@@ -3494,6 +3534,9 @@
       "favorite": false,
       "type": "Internet",
       "genres": [
+        "Hard Rock",
+        "Metal",
+        "Punk",
         "Rock"
       ],
       "visible": true
@@ -3855,7 +3898,10 @@
       "type": "On Air",
       "genres": [
         "Alternative",
-        "Rock"
+        "Rock",
+        "80s",
+        "New Wave",
+        "90s"
       ],
       "visible": true
     },
@@ -3883,7 +3929,10 @@
       "type": "On Air",
       "genres": [
         "Alternative",
-        "Rock"
+        "Rock",
+        "80s",
+        "90s",
+        "2000s"
       ],
       "visible": true
     },
@@ -3949,6 +3998,11 @@
       "favorite": false,
       "type": "On Air",
       "genres": [
+        "60s",
+        "70s",
+        "80s",
+        "90s",
+        "2000s",
         "Classic Rock",
         "Rock"
       ],
@@ -3962,8 +4016,11 @@
       "favorite": false,
       "type": "On Air",
       "genres": [
-        "Classic Hits",
+        "60s",
+        "70s",
         "80s",
+        "90s",
+        "Classic Hits",
         "Pop",
         "Rock"
       ],
@@ -3992,9 +4049,9 @@
       "favorite": false,
       "type": "Internet",
       "genres": [
-        "Alternative",
-        "Indie",
-        "Punk",
+        "Classic Rock",
+        "Hard Rock",
+        "Metal",
         "Rock"
       ],
       "visible": true
@@ -4037,7 +4094,12 @@
       "type": "Internet",
       "genres": [
         "80s",
-        "90s"
+        "90s",
+        "Pop",
+        "Rock",
+        "Dance",
+        "Soft Rock",
+        "Hard Rock"
       ],
       "visible": true
     },
@@ -4049,7 +4111,9 @@
       "favorite": false,
       "type": "Internet",
       "genres": [
-        "Rock"
+        "Alternative",
+        "Rock",
+        "Hard Rock"
       ],
       "visible": true
     },
@@ -4109,7 +4173,10 @@
       "favorite": false,
       "type": "Internet",
       "genres": [
-        "Grunge"
+        "90s",
+        "Grunge",
+        "Alternative",
+        "Rock"
       ],
       "visible": false
     },
@@ -4145,7 +4212,8 @@
       "favorite": true,
       "type": "Internet",
       "genres": [
-        "Classic Rock"
+        "Classic Rock",
+        "Rock"
       ],
       "visible": true
     },
@@ -4169,8 +4237,9 @@
       "favorite": false,
       "type": "Internet",
       "genres": [
-        "Rock",
-        "Classic Rock"
+        "Hard Rock",
+        "Metal",
+        "Rock"
       ],
       "visible": true
     },
