@@ -40,7 +40,7 @@
       "stream": "http://bigrradio.cdnstream1.com/5107_128",
       "url": "https://aceradio.net/",
       "logo": "images/90s-alt-rock.png",
-      "favorite": true,
+      "favorite": false,
       "type": "Internet",
       "genres": [
         "90s",
@@ -79,7 +79,7 @@
       "stream": "http://bigrradio.cdnstream1.com/5116_128",
       "url": "https://aceradio.net/",
       "logo": "images/alternative-channel.png",
-      "favorite": true,
+      "favorite": false,
       "type": "Internet",
       "genres": [
         "Alternative",
@@ -92,7 +92,7 @@
       "stream": "http://bigrradio.cdnstream1.com/5117_128",
       "url": "https://aceradio.net/",
       "logo": "images/awesome-80s-channel.png",
-      "favorite": true,
+      "favorite": false,
       "type": "Internet",
       "genres": [
         "80s"
@@ -104,7 +104,7 @@
       "stream": "http://bigrradio.cdnstream1.com/5119_128",
       "url": "https://aceradio.net/",
       "logo": "images/hair-band-channel.png",
-      "favorite": true,
+      "favorite": false,
       "type": "Internet",
       "genres": [
         "Hair Metal",
@@ -341,7 +341,7 @@
       "stream": "https://hls-01-maximum.hostingradio.ru/maxrhcp/playlist.m3u8",
       "url": "https://maximum.ru/online",
       "logo": "images/maximum-red-hot-chili-peppers.png",
-      "favorite": true,
+      "favorite": false,
       "type": "Internet",
       "genres": [
         "Alternative",
@@ -366,7 +366,7 @@
       "stream": "https://stream.regenbogen2.de/gunsnroses/mp3-128/radiode",
       "url": "https://www.rockfm.de/webradio/guns-n-roses-neu",
       "logo": "images/guns-n-roses.png",
-      "favorite": true,
+      "favorite": false,
       "type": "Internet",
       "genres": [
         "Hard Rock",
@@ -444,7 +444,7 @@
       "stream": "https://ouifm5.ice.infomaniak.ch/ouifm5.mp3",
       "url": "http://www.ouifm.fr/",
       "logo": "images/indie-rock.png",
-      "favorite": true,
+      "favorite": false,
       "type": "Internet",
       "genres": [
         "Indie",
@@ -471,7 +471,7 @@
       "stream": "https://ouifmtopoftheweek.ice.infomaniak.ch/ouifmtopweek.mp3",
       "url": "http://www.ouifm.fr/",
       "logo": "images/top-of-the-week.png",
-      "favorite": true,
+      "favorite": false,
       "type": "Internet",
       "genres": [
         "Rock",
@@ -669,7 +669,7 @@
       "stream": "https://free.rcast.net/259701",
       "url": "",
       "logo": "images/def-leppard.png",
-      "favorite": true,
+      "favorite": false,
       "type": "Internet",
       "genres": [
         "Hard Rock",
@@ -683,7 +683,7 @@
       "stream": "https://stream.rcast.net/259743",
       "url": "",
       "logo": "images/guns-n-roses-radio-sydney.png",
-      "favorite": true,
+      "favorite": false,
       "type": "Internet",
       "genres": [
         "Hard Rock",
@@ -697,7 +697,7 @@
       "stream": "https://stream.rcast.net/259549",
       "url": "",
       "logo": "images/led-zeppelin.png",
-      "favorite": true,
+      "favorite": false,
       "type": "Internet",
       "genres": [
         "Classic Rock",
@@ -711,7 +711,7 @@
       "stream": "https://stream.rcast.net/259657",
       "url": "",
       "logo": "images/r-e-m.png",
-      "favorite": true,
+      "favorite": false,
       "type": "Internet",
       "genres": [
         "Alternative",
@@ -724,7 +724,7 @@
       "stream": "https://stream.rcast.net/259665",
       "url": "",
       "logo": "images/red-hot-chili-peppers.png",
-      "favorite": true,
+      "favorite": false,
       "type": "Internet",
       "genres": [
         "Alternative",
@@ -737,7 +737,7 @@
       "stream": "https://stream.rcast.net/259831",
       "url": "",
       "logo": "images/90s-alternative.png",
-      "favorite": true,
+      "favorite": false,
       "type": "Internet",
       "genres": [
         "90s",
@@ -780,7 +780,7 @@
       "stream": "https://stream.rcast.net/259801",
       "url": "",
       "logo": "images/80s-alternative.png",
-      "favorite": true,
+      "favorite": false,
       "type": "Internet",
       "genres": [
         "80s",
@@ -794,7 +794,7 @@
       "stream": "https://stream.rcast.net/259667",
       "url": "",
       "logo": "images/tom-petty.png",
-      "favorite": true,
+      "favorite": false,
       "type": "Internet",
       "genres": [
         "Classic Rock",
@@ -807,7 +807,7 @@
       "stream": "https://stream.rcast.net/259666",
       "url": "",
       "logo": "images/van-halen.png",
-      "favorite": true,
+      "favorite": false,
       "type": "Internet",
       "genres": [
         "Hard Rock",
@@ -821,7 +821,7 @@
       "stream": "https://stream.rcast.net/259606",
       "url": "",
       "logo": "images/u2.png",
-      "favorite": true,
+      "favorite": false,
       "type": "Internet",
       "genres": [
         "Alternative",
@@ -834,7 +834,7 @@
       "stream": "https://drive.uber.radio/uber/cmrjasonaldean/icecast.audio",
       "url": "https://you.radio/station/country-jason-aldean",
       "logo": "images/jason-aldean.png",
-      "favorite": true,
+      "favorite": false,
       "type": "Internet",
       "genres": [
         "Country"
@@ -846,7 +846,7 @@
       "stream": "https://streaming.exclusive.radio/er/rem/icecast.audio",
       "url": "https://you.radio/station/exclusiveradio-rem",
       "logo": "images/rem.png",
-      "favorite": true,
+      "favorite": false,
       "type": "Internet",
       "genres": [
         "Alternative",
@@ -859,7 +859,7 @@
       "stream": "https://streaming.exclusive.radio/er/remhits/icecast.audio",
       "url": "https://you.radio/station/exclusivehits-rem-hits",
       "logo": "images/rem-hits.png",
-      "favorite": true,
+      "favorite": false,
       "type": "Internet",
       "genres": [
         "Pop",
@@ -873,7 +873,7 @@
       "stream": "https://streaming.exclusive.radio/er/defleppard/icecast.audio",
       "url": "https://you.radio/station/exclusiveradio-def-leppard",
       "logo": "images/def-leppard-youradio.png",
-      "favorite": true,
+      "favorite": false,
       "type": "Internet",
       "genres": [
         "Hard Rock",
@@ -913,7 +913,7 @@
       "stream": "https://streaming.exclusive.radio/er/tompetty/icecast.audio",
       "url": "https://you.radio/station/exclusiveradio-tom-petty",
       "logo": "images/tom-petty-youradio.png",
-      "favorite": true,
+      "favorite": false,
       "type": "Internet",
       "genres": [
         "Classic Rock",
@@ -926,7 +926,7 @@
       "stream": "https://streaming.exclusive.radio/er/tompettyhits/icecast.audio",
       "url": "https://you.radio/station/exclusivehits-tom-petty-hits",
       "logo": "images/tom-petty-hits.png",
-      "favorite": true,
+      "favorite": false,
       "type": "Internet",
       "genres": [
         "Pop",
@@ -953,7 +953,7 @@
       "stream": "http://streaming.exclusive.radio/er-app/aerosmith/icecast.audio",
       "url": "https://you.radio/station/exclusiveradio-aerosmith",
       "logo": "images/aerosmith.png",
-      "favorite": true,
+      "favorite": false,
       "type": "Internet",
       "genres": [
         "Classic Rock",
@@ -967,7 +967,7 @@
       "stream": "https://streaming.exclusive.radio/er/aerosmithhits/icecast.audio",
       "url": "https://you.radio/station/exclusivehits-aerosmith-hits",
       "logo": "images/aerosmith-hits.png",
-      "favorite": true,
+      "favorite": false,
       "type": "Internet",
       "genres": [
         "Pop",
@@ -1034,7 +1034,7 @@
       "stream": "https://streaming.exclusive.radio/er/ledzeppelin/icecast.audio",
       "url": "https://you.radio/station/exclusiveradio-led-zeppelin",
       "logo": "images/led-zeppelin-youradio.png",
-      "favorite": true,
+      "favorite": false,
       "type": "Internet",
       "genres": [
         "Classic Rock",
@@ -1048,7 +1048,7 @@
       "stream": "https://streaming.exclusive.radio/er/ledzeppelinhits/icecast.audio",
       "url": "https://you.radio/station/exclusivehits-led-zeppelin-hits",
       "logo": "images/led-zeppelin-hits.png",
-      "favorite": true,
+      "favorite": false,
       "type": "Internet",
       "genres": [
         "Pop",
@@ -1089,7 +1089,7 @@
       "stream": "https://streaming.exclusive.radio/er/u2/icecast.audio",
       "url": "https://you.radio/station/exclusiveradio-u2",
       "logo": "images/u2-youradio.png",
-      "favorite": true,
+      "favorite": false,
       "type": "Internet",
       "genres": [
         "Alternative",
@@ -1102,7 +1102,7 @@
       "stream": "https://streaming.exclusive.radio/er/u2hits/icecast.audio",
       "url": "https://you.radio/station/exclusivehits-u2-hits",
       "logo": "images/u2-hits.png",
-      "favorite": true,
+      "favorite": false,
       "type": "Internet",
       "genres": [
         "Pop",
@@ -1212,7 +1212,7 @@
       "stream": "https://streaming.exclusive.radio/er/theblackcrowes/icecast.audio",
       "url": "https://you.radio/station/exclusiveradio-black-crowes",
       "logo": "images/black-crowes.png",
-      "favorite": true,
+      "favorite": false,
       "type": "Internet",
       "genres": [
         "Southern Rock",
@@ -1286,7 +1286,7 @@
       "stream": "https://streaming.exclusive.radio/er/foofighters/icecast.audio",
       "url": "https://you.radio/station/exclusiveradio-foo-fighters",
       "logo": "images/foo-fighters.png",
-      "favorite": true,
+      "favorite": false,
       "type": "Internet",
       "genres": [
         "Alternative",
@@ -1299,7 +1299,7 @@
       "stream": "https://streaming.exclusive.radio/er/gunsnroses/icecast.audio",
       "url": "https://you.radio/station/exclusiveradio-guns-n-roses",
       "logo": "images/guns-n-roses-youradio.png",
-      "favorite": true,
+      "favorite": false,
       "type": "Internet",
       "genres": [
         "Hard Rock",
@@ -1340,7 +1340,7 @@
       "stream": "https://streaming.exclusive.radio/er/kennychesney/icecast.audio",
       "url": "https://you.radio/station/exclusiveradio-kenny-chesney",
       "logo": "images/kenny-chesney.png",
-      "favorite": true,
+      "favorite": false,
       "type": "Internet",
       "genres": [
         "Country"
@@ -1352,7 +1352,7 @@
       "stream": "https://drive.uber.radio/uber/cmrkennychesney/icecast.audio",
       "url": "https://you.radio/station/country-kenny-chesney",
       "logo": "images/kenny-chesney-youradio.png",
-      "favorite": true,
+      "favorite": false,
       "type": "Internet",
       "genres": [
         "Country"
@@ -1364,7 +1364,7 @@
       "stream": "https://streaming.exclusive.radio/er/vanhalen/icecast.audio",
       "url": "https://you.radio/station/exclusiveradio-van-halen",
       "logo": "images/YouMusicVanHalen.png",
-      "favorite": true,
+      "favorite": false,
       "type": "Internet",
       "genres": [
         "Hard Rock",
@@ -1404,7 +1404,7 @@
       "stream": "https://streaming.exclusive.radio/er/chilipeppers/icecast.audio",
       "url": "https://you.radio/station/exclusiveradio-red-hot-chili-peppers",
       "logo": "images/red-hot-chili-peppers-youradio.png",
-      "favorite": true,
+      "favorite": false,
       "type": "Internet",
       "genres": [
         "Alternative",
@@ -1444,7 +1444,7 @@
       "stream": "https://streaming.exclusive.radio/er/stonetemplepilots/icecast.audio",
       "url": "https://you.radio/station/exclusiveradio-stone-temple-pilots",
       "logo": "images/stp.png",
-      "favorite": true,
+      "favorite": false,
       "type": "Internet",
       "genres": [
         "Grunge",
@@ -1509,7 +1509,7 @@
       "stream": "https://drive.uber.radio/uber/cmrchrisstapleton/icecast.audio",
       "url": "https://you.radio/station/country-chris-stapleton",
       "logo": "images/chris-stapleton.png",
-      "favorite": true,
+      "favorite": false,
       "type": "Internet",
       "genres": [
         "Country"
@@ -2082,7 +2082,7 @@
       "stream": "http://c2.auracast.net:8048/stream",
       "url": "https://www.hits80s.com/",
       "logo": "images/hits-80s.png",
-      "favorite": true,
+      "favorite": false,
       "type": "Internet",
       "genres": [
         "80s",
@@ -2108,7 +2108,7 @@
       "stream": "https://an06.cdn.eurozet.pl/ANTUNP.mp3",
       "url": "https://player.antyradio.pl/Kanaly-muzyczne/Antyradio-Unplugged",
       "logo": "images/antyradio-unplugged.png",
-      "favorite": true,
+      "favorite": false,
       "type": "Internet",
       "genres": [
         "Acoustic"
@@ -2134,7 +2134,7 @@
       "stream": "https://radio.turbo.net.au/stream",
       "url": "https://www.thedumpradio.com/",
       "logo": "images/the-dump-radio.png",
-      "favorite": true,
+      "favorite": false,
       "type": "Internet",
       "genres": [
         "90s",
@@ -2168,7 +2168,7 @@
       "stream": "http://seahorse.juststreamwith.us:8000/stream",
       "url": "http://www.wyml.us/",
       "logo": "images/wyml-99-9.png",
-      "favorite": true,
+      "favorite": false,
       "type": "On Air",
       "genres": [
         "80s",
@@ -2183,7 +2183,7 @@
       "stream": "https://edgewave.stream.laut.fm/edgewave",
       "url": "https://onlineradiobox.com/at/edgewave/",
       "logo": "images/edge-wave-radio.png",
-      "favorite": true,
+      "favorite": false,
       "type": "Internet",
       "genres": [
         "Alternative",
@@ -2225,7 +2225,7 @@
       "stream": "https://listen-ssvcbfbs.sharp-stream.com/ssvcbfbs22.aac",
       "url": "https://radio.bfbs.com/stations/bfbs-edge",
       "logo": "images/bfbs-edge.png",
-      "favorite": true,
+      "favorite": false,
       "type": "Internet",
       "genres": [
         "Alternative",
@@ -2280,7 +2280,7 @@
       "stream": "https://das-edge63-live365-dal03.cdnstream.com/a55555",
       "url": "https://das-edge63-live365-dal03.cdnstream.com/a55555",
       "logo": "images/radio-2810-alternative.png",
-      "favorite": false,
+      "favorite": true,
       "type": "Internet",
       "genres": [
         "Alternative",
@@ -2346,7 +2346,7 @@
       "stream": "http://das-edge11-live365-dal03.cdnstream.com/a37524",
       "url": "",
       "logo": "images/the-mullet-country.png",
-      "favorite": true,
+      "favorite": false,
       "type": "Internet",
       "genres": [
         "Country"
@@ -2564,7 +2564,7 @@
       "stream": "https://prod-13-222-197-5.amperwave.net/townsquare-waalfmaac-hlsc3.m3u8/",
       "url": "https://991thewhale.com/",
       "logo": "images/the-whale-99-1.png",
-      "favorite": true,
+      "favorite": false,
       "type": "On Air",
       "genres": [
         "Classic Rock",
@@ -2577,7 +2577,7 @@
       "stream": "http://voice.wvfs.fsu.edu:8000/stream",
       "url": "https://wvfs.fsu.edu/",
       "logo": "images/wvfs-tallahassee.png",
-      "favorite": true,
+      "favorite": false,
       "type": "On Air",
       "genres": [
         "Alternative",
@@ -2591,7 +2591,7 @@
       "stream": "https://live.radiorockhits.com/listen/radiorockhits/radio.mp3",
       "url": "https://radiorockhits.com",
       "logo": "images/radio-rock-hits.png",
-      "favorite": true,
+      "favorite": false,
       "type": "Internet",
       "genres": [
         "Rock"
@@ -2617,7 +2617,7 @@
       "stream": "https://ice8.securenetsystems.net/KMYZ",
       "url": "https://edgetulsa.com/",
       "logo": "images/z-104-5-the-edge.png",
-      "favorite": true,
+      "favorite": false,
       "type": "On Air",
       "genres": [
         "Alternative",
@@ -2642,7 +2642,7 @@
       "stream": "https://vistaradio.streamb.live/SB00040",
       "url": "https://www.myprincegeorgenow.com/on-air/",
       "logo": "images/country-97.png",
-      "favorite": true,
+      "favorite": false,
       "type": "On Air",
       "genres": [
         "Country"
@@ -2668,7 +2668,7 @@
       "stream": "https://vistaradio.streamb.live/SB00066",
       "url": "https://www.myprincegeorgenow.com/on-air/",
       "logo": "images/94-3-the-goat.png",
-      "favorite": true,
+      "favorite": false,
       "type": "On Air",
       "genres": [
         "Classic Rock",
@@ -2681,7 +2681,7 @@
       "stream": "https://purerock.radioca.st/stream",
       "url": "https://www.purerock.us/",
       "logo": "images/purerock-us.png",
-      "favorite": true,
+      "favorite": false,
       "type": "Internet",
       "genres": [
         "Rock"
@@ -2746,7 +2746,7 @@
       "stream": "https://18863.live.streamtheworld.com/WOZZFMAAC_SC",
       "url": "https://947thebeast.com/",
       "logo": "images/94-7-102-9-the-beast.png",
-      "favorite": true,
+      "favorite": false,
       "type": "On Air",
       "genres": [
         "Hard Rock",
@@ -2774,7 +2774,7 @@
       "stream": "https://woodward-radio.streamb.live/SB00131",
       "url": "https://www.1043thefuse.com/",
       "logo": "images/104-3-the-fuse.png",
-      "favorite": true,
+      "favorite": false,
       "type": "On Air",
       "genres": [
         "Alternative",
@@ -2788,7 +2788,7 @@
       "stream": "https://radio.jump.bg/proxy/feed104?mp=/MSRR",
       "url": "https://metrocast.top/rock-hd/",
       "logo": "images/country-rock-station.png",
-      "favorite": true,
+      "favorite": false,
       "type": "Internet",
       "genres": [
         "Country",
@@ -2828,7 +2828,7 @@
       "stream": "https://stream6.megarockradio.net/",
       "url": "https://megarockradio.net/",
       "logo": "images/megarock-radio.png",
-      "favorite": true,
+      "favorite": false,
       "type": "Internet",
       "genres": [
         "Rock"
@@ -2869,7 +2869,7 @@
       "stream": "https://stream.aiir.com/w5gqqmqf9crtv?_=675740",
       "url": "https://x1075iowa.com/",
       "logo": "images/x107-5-real-alternative.png",
-      "favorite": true,
+      "favorite": false,
       "type": "On Air",
       "genres": [
         "Alternative",
@@ -2882,7 +2882,7 @@
       "stream": "https://29023.live.streamtheworld.com:443/KINK_SC",
       "url": "https://kink.nl/",
       "logo": "images/kink.png",
-      "favorite": true,
+      "favorite": false,
       "type": "On Air",
       "genres": [
         "Alternative",
@@ -2910,7 +2910,7 @@
       "stream": "https://prod-18-234-58-253.amperwave.net/audacy-kroqfmaac-hlsc.m3u8",
       "url": "https://www.audacy.com/stations/kroq",
       "logo": "images/kroq.png",
-      "favorite": true,
+      "favorite": false,
       "type": "On Air",
       "genres": [
         "Alternative",
@@ -2923,7 +2923,7 @@
       "stream": "https://www.streamvortex.com:8444/s/12200/",
       "url": "https://www.thesocalsound.org/",
       "logo": "images/the-socal-sound.png",
-      "favorite": true,
+      "favorite": false,
       "type": "On Air",
       "genres": [
         "Alternative",
@@ -3023,7 +3023,7 @@
       "stream": "https://das-edge27-sa23-lax02.cdnstream.com/1552_128",
       "url": "https://wdarefm.com/",
       "logo": "images/dare-fm.png",
-      "favorite": true,
+      "favorite": false,
       "type": "Internet",
       "genres": [
         "80s",
@@ -3110,7 +3110,7 @@
       "stream": "https://servidor34.brlogic.com:8014/live",
       "url": "https://nomundodorock.com/",
       "logo": "images/no-mundo-do-rock.png",
-      "favorite": true,
+      "favorite": false,
       "type": "Internet",
       "genres": [
         "Rock"
@@ -3185,7 +3185,7 @@
       "stream": "https://27443.live.streamtheworld.com/RADIO_89FM_ADP.aac",
       "url": "https://www.radiorock.com.br/",
       "logo": "images/89fm-a-radio-rock.png",
-      "favorite": true,
+      "favorite": false,
       "type": "On Air",
       "genres": [
         "Rock"
@@ -3197,7 +3197,7 @@
       "stream": "http://playerservices.streamtheworld.com/api/livestream-redirect/T_RAD_80S_S01.mp3",
       "url": "https://totallyradio.com.au/",
       "logo": "images/totally-radio-80s.png",
-      "favorite": true,
+      "favorite": false,
       "type": "Internet",
       "genres": [
         "80s"
@@ -3209,7 +3209,7 @@
       "stream": "http://playerservices.streamtheworld.com/api/livestream-redirect/T_RAD_ROCK_S01.mp3",
       "url": "https://totallyradio.com.au/",
       "logo": "images/totally-radio-rock.png",
-      "favorite": true,
+      "favorite": false,
       "type": "Internet",
       "genres": [
         "Rock"
@@ -3221,7 +3221,7 @@
       "stream": "http://playerservices.streamtheworld.com/api/livestream-redirect/T_RAD_COUNTRY_S01.mp3",
       "url": "https://totallyradio.com.au/",
       "logo": "images/totally-radio-country.png",
-      "favorite": true,
+      "favorite": false,
       "type": "Internet",
       "genres": [
         "Country"
@@ -3233,7 +3233,7 @@
       "stream": "http://playerservices.streamtheworld.com/api/livestream-redirect/T_RAD_90S_S01.mp3",
       "url": "https://totallyradio.com.au/",
       "logo": "images/totally-radio-90s.png",
-      "favorite": true,
+      "favorite": false,
       "type": "Internet",
       "genres": [
         "90s"
@@ -3245,7 +3245,7 @@
       "stream": "https://fluxmusic.api.radiosphere.io/channels/15b5625a-fdbc-4d08-8b7c-9c9b331e1977/stream.aac",
       "url": "https://www.fluxfm.de/",
       "logo": "images/fluxfm-hiphop-classics.png",
-      "favorite": true,
+      "favorite": false,
       "type": "Internet",
       "genres": [
         "Hip-Hop/Rap"
@@ -3257,7 +3257,7 @@
       "stream": "https://fluxmusic.api.radiosphere.io/channels/4885aa15-eecb-49ed-9958-106ce4c95191/stream.aac",
       "url": "https://www.fluxfm.de/",
       "logo": "images/fluxfm-alternative.png",
-      "favorite": true,
+      "favorite": false,
       "type": "Internet",
       "genres": [
         "Alternative",
@@ -3282,7 +3282,7 @@
       "stream": "https://fluxmusic.api.radiosphere.io/channels/7ee29cf1-7561-4ba6-9c9b-cc4faebbaf28/stream.aac",
       "url": "https://www.fluxfm.de/",
       "logo": "images/fluxfm-90s.png",
-      "favorite": true,
+      "favorite": false,
       "type": "Internet",
       "genres": [
         "90s"
@@ -3294,7 +3294,7 @@
       "stream": "https://stream.rpr1.de/hiphop/aac-128/homepage/",
       "url": "https://www.rpr1.de/",
       "logo": "images/rpr1-old-school-hip-hop.png",
-      "favorite": true,
+      "favorite": false,
       "type": "Internet",
       "genres": [
         "Hip-Hop/Rap",
@@ -3307,7 +3307,7 @@
       "stream": "https://stream.rpr1.de/acoustic/aac-128/homepage/",
       "url": "https://www.rpr1.de/",
       "logo": "images/rpr1-acoustic.png",
-      "favorite": true,
+      "favorite": false,
       "type": "Internet",
       "genres": [
         "Acoustic"
@@ -3345,7 +3345,7 @@
       "stream": "https://stream.rpr1.de/metal/aac-128/homepage/",
       "url": "https://www.rpr1.de/",
       "logo": "images/rpr1-heavy-metal.png",
-      "favorite": true,
+      "favorite": false,
       "type": "Internet",
       "genres": [
         "Metal",
@@ -3359,7 +3359,7 @@
       "stream": "https://stream.rpr1.de/country/aac-128/homepage/",
       "url": "https://www.rpr1.de/",
       "logo": "images/rpr1-country.png",
-      "favorite": true,
+      "favorite": false,
       "type": "Internet",
       "genres": [
         "Country"
@@ -3371,7 +3371,7 @@
       "stream": "https://stream.rpr1.de/80er/aac-128/homepage/",
       "url": "https://www.rpr1.de/",
       "logo": "images/rpr1-80s.png",
-      "favorite": true,
+      "favorite": false,
       "type": "Internet",
       "genres": [
         "80s"
@@ -3383,7 +3383,7 @@
       "stream": "https://stream.rpr1.de/90errock/aac-128/homepage/",
       "url": "https://www.rpr1.de/",
       "logo": "images/rpr1-90s-rock.png",
-      "favorite": true,
+      "favorite": false,
       "type": "Internet",
       "genres": [
         "90s",
@@ -3409,7 +3409,7 @@
       "stream": "https://cast.streamkast.co/wgmpfm",
       "url": "https://1049thegump.com/",
       "logo": "images/the-gump-104-9fm.png",
-      "favorite": true,
+      "favorite": false,
       "type": "On Air",
       "genres": [
         "Classic Rock",
@@ -3435,7 +3435,7 @@
       "stream": "https://canada1.reliastream.com/proxy/afr?mp=/stream",
       "url": "https://internetfm.com/music/acid-flashback/",
       "logo": "images/acid-flashback.png",
-      "favorite": true,
+      "favorite": false,
       "type": "Internet",
       "genres": [
         "60s",
@@ -3451,7 +3451,7 @@
       "stream": "https://das-edge59-sa48-futuri-lax02.cdnstream.com/7047_48k.aac/playlist.m3u8",
       "url": "https://www.1049therebel.com/",
       "logo": "images/104-9-the-rebel.png",
-      "favorite": true,
+      "favorite": false,
       "type": "On Air",
       "genres": [
         "Classic Rock",
@@ -3464,7 +3464,7 @@
       "stream": "https://n0b.radiojar.com/p8107tpu6k8uv",
       "url": "https://www.937wvlz.com/",
       "logo": "images/93-7-wvlz.png",
-      "favorite": true,
+      "favorite": false,
       "type": "On Air",
       "genres": [
         "Hard Rock",
@@ -3491,7 +3491,7 @@
       "stream": "https://usa12.fastcast4u.com/proxy/rockrage?mp=/1",
       "url": "https://www.rockrageradio.com/",
       "logo": "images/rock-rage-radio.png",
-      "favorite": true,
+      "favorite": false,
       "type": "Internet",
       "genres": [
         "Rock"
@@ -3517,7 +3517,7 @@
       "stream": "https://das-sa39.cdnstream1.com/5591_128",
       "url": "https://littlive.com/stations",
       "logo": "images/litt-rock.png",
-      "favorite": true,
+      "favorite": false,
       "type": "Internet",
       "genres": [
         "Rock"
@@ -3529,7 +3529,7 @@
       "stream": "https://das-sa39.cdnstream1.com/5561_128",
       "url": "https://littlive.com/",
       "logo": "images/litt-alt.png",
-      "favorite": true,
+      "favorite": false,
       "type": "Internet",
       "genres": [
         "Alternative",
@@ -3542,7 +3542,7 @@
       "stream": "https://das-sa39.cdnstream1.com/5556_128",
       "url": "https://littlive.com/",
       "logo": "images/litt-1580-classic-hip-hop.png",
-      "favorite": true,
+      "favorite": false,
       "type": "Internet",
       "genres": [
         "Hip-Hop/Rap"
@@ -3554,7 +3554,7 @@
       "stream": "https://das-sa39.cdnstream1.com/5602_128",
       "url": "",
       "logo": "images/the-strip-hair-bands.png",
-      "favorite": true,
+      "favorite": false,
       "type": "Internet",
       "genres": [
         "Hair Metal",
@@ -3568,7 +3568,7 @@
       "stream": "https://ice5.securenetsystems.net/KXLR",
       "url": "https://xrock959.com/",
       "logo": "images/xrock-95-9-fm.png",
-      "favorite": true,
+      "favorite": false,
       "type": "On Air",
       "genres": [
         "Rock"
@@ -3580,7 +3580,7 @@
       "stream": "http://s2.stationplaylist.com:7018/stream.mp3",
       "url": "https://502rockradio.com/",
       "logo": "images/502-rock-radio.png",
-      "favorite": true,
+      "favorite": false,
       "type": "Internet",
       "genres": [
         "Rock"
@@ -3592,7 +3592,7 @@
       "stream": "https://usa6.fastcast4u.com/proxy/bigfeat2?mp=/1&1788668576242",
       "url": "https://www.asteriskradio.com/",
       "logo": "images/asterisk-radio.png",
-      "favorite": true,
+      "favorite": false,
       "type": "Internet",
       "genres": [
         "80s",
@@ -3607,7 +3607,7 @@
       "stream": "https://usa6.fastcast4u.com/proxy/bzruyqwq?mp=/1&1788670318105",
       "url": "https://www.asteriskradio.com/",
       "logo": "images/93-z-kamz-80s-el-paso.png",
-      "favorite": true,
+      "favorite": false,
       "type": "Internet",
       "genres": [
         "80s"
@@ -3632,7 +3632,7 @@
       "stream": "https://stream.kixfm.co.nz:8178/stream",
       "url": "https://kixfm.co.nz/",
       "logo": "images/kix-fm.png",
-      "favorite": true,
+      "favorite": false,
       "type": "On Air",
       "genres": [
         "Country"
@@ -3644,7 +3644,7 @@
       "stream": "https://listen.uturnradio.com/classic_rock",
       "url": "https://www.uturnradio.com/",
       "logo": "images/uturnradio.png",
-      "favorite": true,
+      "favorite": false,
       "type": "Internet",
       "genres": [
         "Alternative",
@@ -3658,7 +3658,7 @@
       "stream": "https://usa3.fastcast4u.com/proxy/markskinradio/stream",
       "url": "https://markskinradio.com/",
       "logo": "images/mark-skin-radio.png",
-      "favorite": true,
+      "favorite": false,
       "type": "Internet",
       "genres": [
         "Alternative",
@@ -3686,7 +3686,7 @@
       "stream": "https://s2.stationplaylist.com:7076/listen.mp3",
       "url": "https://crossroadslagrange.mcgillmediaproductions.com/",
       "logo": "images/crossroads-la-grange-classic-hits.png",
-      "favorite": true,
+      "favorite": false,
       "type": "Internet",
       "genres": [
         "Pop",
@@ -3699,7 +3699,7 @@
       "stream": "https://nr5.newradio.it/proxy/fterenzi?mp=/stream",
       "url": "https://www.radiooctopus.it/",
       "logo": "images/radio-octopus.png",
-      "favorite": true,
+      "favorite": false,
       "type": "Internet",
       "genres": [
         "Alternative",
@@ -3725,7 +3725,7 @@
       "stream": "https://hdradiohot100-rfritschka.radioca.st/;",
       "url": "https://hd-radio.net/",
       "logo": "images/hd-r-net-the-80s.png",
-      "favorite": true,
+      "favorite": false,
       "type": "Internet",
       "genres": [
         "80s"
@@ -3737,7 +3737,7 @@
       "stream": "https://hdradioclassicrock-rfritschka.radioca.st/;",
       "url": "https://hd-radio.net/",
       "logo": "images/hd-r-net-classic-rock.png",
-      "favorite": true,
+      "favorite": false,
       "type": "Internet",
       "genres": [
         "Classic Rock",
@@ -3774,7 +3774,7 @@
       "stream": "https://17793.live.streamtheworld.com/KZCRFMAAC_SC",
       "url": "https://fergusnow.com/z103-home/",
       "logo": "images/z103-3-real-rock.png",
-      "favorite": true,
+      "favorite": false,
       "type": "On Air",
       "genres": [
         "Rock"
@@ -3786,7 +3786,7 @@
       "stream": "https://streaming.live365.com/a22520",
       "url": "https://altrockisdead.com/",
       "logo": "images/altrock-isdead-com.png",
-      "favorite": true,
+      "favorite": false,
       "type": "Internet",
       "genres": [
         "Alternative",
@@ -3799,7 +3799,7 @@
       "stream": "https://streaming.live365.com/a73319",
       "url": "https://www.villageradio.net/",
       "logo": "images/village-radio.png",
-      "favorite": true,
+      "favorite": false,
       "type": "Internet",
       "genres": [
         "Classic Hits",
@@ -3813,7 +3813,7 @@
       "stream": "https://ec7.yesstreaming.net:1360/stream",
       "url": "https://dirtysouthradioonline.com/",
       "logo": "images/dirty-south-radio.png",
-      "favorite": true,
+      "favorite": false,
       "type": "Internet",
       "genres": [
         "Hip-Hop/Rap"
@@ -3838,7 +3838,7 @@
       "stream": "https://live.amperwave.net/direct/audacy-winshd2aac-imc",
       "url": "https://www.audacy.com/alt923",
       "logo": "images/alt-92-3-fm.png",
-      "favorite": true,
+      "favorite": false,
       "type": "On Air",
       "genres": [
         "Alternative",
@@ -3851,7 +3851,7 @@
       "stream": "https://ais-sa1.streamon.fm/7346_48k.aac",
       "url": "https://x96.com/",
       "logo": "images/x-96.png",
-      "favorite": true,
+      "favorite": false,
       "type": "On Air",
       "genres": [
         "Alternative",
@@ -3879,7 +3879,7 @@
       "stream": "https://ais-sa1.streamon.fm/10586_96k.aac/playlist.m3u8",
       "url": "https://1073cleveland.com/",
       "logo": "images/107-3-alternative-cleveland.png",
-      "favorite": true,
+      "favorite": false,
       "type": "On Air",
       "genres": [
         "Alternative",
@@ -3892,7 +3892,7 @@
       "stream": "https://live.amperwave.net/manifest/saga-wlzxfmaac-hlsc2.m3u8",
       "url": "https://lazer993.com/",
       "logo": "images/lazer-99-3.png",
-      "favorite": true,
+      "favorite": false,
       "type": "On Air",
       "genres": [
         "Hard Rock",
@@ -3907,7 +3907,7 @@
       "stream": "https://live.amperwave.net/manifest/audacy-knrkfmaac-imc",
       "url": "https://www.audacy.com/947",
       "logo": "images/94-7-fm.png",
-      "favorite": true,
+      "favorite": false,
       "type": "On Air",
       "genres": [
         "Alternative",
@@ -3920,7 +3920,7 @@
       "stream": "https://prod-44-195-61-138.amperwave.net/bristolbroad-wexxfmaac-hlsc2.m3u8",
       "url": "https://www.993thex.com/",
       "logo": "images/99-3-the-x.png",
-      "favorite": true,
+      "favorite": false,
       "type": "On Air",
       "genres": [
         "Alternative",
@@ -3933,7 +3933,7 @@
       "stream": "https://playerservices.streamtheworld.com/api/livestream-redirect/KMGXFM_SC?dist=",
       "url": "https://backyardbend.com/thex1007/",
       "logo": "images/the-x-100-7.png",
-      "favorite": true,
+      "favorite": false,
       "type": "On Air",
       "genres": [
         "Alternative",
@@ -3946,7 +3946,7 @@
       "stream": "https://live.amperwave.net/direct//sunbury-weghfmmp3-imc2",
       "url": "https://www.eagle107.com/",
       "logo": "images/eagle-107.png",
-      "favorite": true,
+      "favorite": false,
       "type": "On Air",
       "genres": [
         "Classic Rock",
@@ -3959,7 +3959,7 @@
       "stream": "https://prod-44-195-61-138.amperwave.net/saga-kuqlfmaac-hlsc1.m3u8/",
       "url": "https://kool98.com/",
       "logo": "images/kool-98-3.png",
-      "favorite": true,
+      "favorite": false,
       "type": "On Air",
       "genres": [
         "Classic Hits",
@@ -3974,7 +3974,7 @@
       "stream": "https://14123.live.streamtheworld.com/WHBZFMAAC_SC",
       "url": "https://1065thebuzz.com/",
       "logo": "images/106-5-the-buzz.png",
-      "favorite": true,
+      "favorite": false,
       "type": "On Air",
       "genres": [
         "Hard Rock",
@@ -3989,7 +3989,7 @@
       "stream": "https://streaming.live365.com/a68405",
       "url": "https://savageradiorocks.weebly.com/",
       "logo": "images/savage-radio.png",
-      "favorite": true,
+      "favorite": false,
       "type": "Internet",
       "genres": [
         "Alternative",
@@ -4019,7 +4019,7 @@
       "stream": "https://das-edge14-live365-dal02.cdnstream.com/a68302",
       "url": "https://montcalmvibe.com/",
       "logo": "images/TheVibe.png",
-      "favorite": true,
+      "favorite": false,
       "type": "Internet",
       "genres": [
         "80s",
@@ -4118,7 +4118,7 @@
       "stream": "https://sr1.publicssl.net/srv/8004/live",
       "url": "http://www.104fm.ca/",
       "logo": "images/104FM.png",
-      "favorite": true,
+      "favorite": false,
       "type": "Internet",
       "genres": [
         "Rock"
@@ -4166,7 +4166,7 @@
       "stream": "https://s6.autopo.st/proxy/ggjdvxin?mp=/stream",
       "url": "https://www.knac.com/",
       "logo": "images/KNAC.png",
-      "favorite": true,
+      "favorite": false,
       "type": "Internet",
       "genres": [
         "Rock",
@@ -4179,7 +4179,7 @@
       "stream": "https://cmg.streamguys1.com/tam1015hd2/tam1015hd2-sgplayer-aac",
       "url": "https://www.97xonline.com/",
       "logo": "images/97X.png",
-      "favorite": true,
+      "favorite": false,
       "type": "On Air",
       "genres": [
         "Alternative",
@@ -4285,7 +4285,7 @@
       "stream": "https://ice64.securenetsystems.net/WXRK",
       "url": "https://923xrk.org",
       "logo": "images/rockhits-92-3.png",
-      "favorite": false,
+      "favorite": true,
       "type": "Internet",
       "genres": [],
       "visible": true
@@ -4295,7 +4295,7 @@
       "stream": "https://ice41.securenetsystems.net/KNTU",
       "url": "https://881indie.com/",
       "logo": "images/88-1-indie.png",
-      "favorite": false,
+      "favorite": true,
       "type": "On Air",
       "genres": [],
       "visible": true
@@ -4305,7 +4305,7 @@
       "stream": "https://stream.revma.ihrhls.com/zc2525/hls.m3u8",
       "url": "https://dc101.iheart.com/",
       "logo": "images/dc101.png",
-      "favorite": false,
+      "favorite": true,
       "type": "On Air",
       "genres": [],
       "visible": true
@@ -4335,7 +4335,7 @@
       "stream": "https://stream.revma.ihrhls.com/zc1645/hls.m3u8",
       "url": "https://wrdu.iheart.com/",
       "logo": "images/100-7-rdu.png",
-      "favorite": false,
+      "favorite": true,
       "type": "On Air",
       "genres": [],
       "visible": true
