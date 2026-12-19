@@ -50,6 +50,7 @@ tbody tr:hover{background:#eee}
 .genres{min-width:180px}
 .genre-list{display:flex;flex-wrap:wrap;gap:4px;align-items:center}
 .pill{display:inline-block;padding:3px 7px;border-radius:999px;background:#eee;border:1px solid #bbb;font-size:11px}
+.missing-genre{background:#ffe0e0;border-color:#c66;color:#900;font-weight:700}
 .edit-icon{border:0;background:transparent;padding:2px 4px;font-size:15px;line-height:1;color:#555}
 .edit-icon:hover{color:#111;background:#ddd}
 .type-cell{width:105px;min-width:105px}.type-select{min-width:95px}.url{min-width:280px}
@@ -85,6 +86,7 @@ tbody tr:hover{background:#eee}
 <div class="controls">
 <input id="search" placeholder="Search stations…">
 <select id="genre"><option value="">All Genres</option></select>
+<select id="genreStatus"><option value="">All Stations</option><option value="has">Has Genre</option><option value="missing">Missing Genre</option></select>
 <select id="type"><option value="">All Types</option><option>Internet</option><option>On Air</option></select>
 <select id="visibility"><option value="">All Visibility</option><option value="true">Visible</option><option value="false">Hidden</option></select>
 <select id="favorite"><option value="">All Favorites</option><option value="true">Favorites</option><option value="false">Not Favorites</option></select>
@@ -147,6 +149,7 @@ const genre=document.getElementById('genre');
 const type=document.getElementById('type');
 const visibility=document.getElementById('visibility');
 const favorite=document.getElementById('favorite');
+const genreStatus=document.getElementById('genreStatus');
 const stats=document.getElementById('stats');
 const genreModal=document.getElementById('genreModal');
 const genreOptions=document.getElementById('genreOptions');
@@ -293,11 +296,15 @@ function render(){
   const t=type.value;
   const v=visibility.value;
   const f=favorite.value;
+  const gs=genreStatus.value;
   const rows=[];
 
   stations.forEach((s,i)=>{
     if(q&&!String(s.name||'').toLowerCase().includes(q))return;
     if(g&&!(s.genres||[]).includes(g))return;
+    const hasGenre=Array.isArray(s.genres)&&s.genres.length>0;
+    if(gs==='has'&&!hasGenre)return;
+    if(gs==='missing'&&hasGenre)return;
     if(t&&s.type!==t)return;
     if(v&&String(s.visible)!==v)return;
     if(f&&String(s.favorite)!==f)return;
@@ -323,6 +330,7 @@ function render(){
       <td class="genres">
         <div class="genre-list">
           ${genres.map(g=>`<span class="pill">${esc(g)}</span>`).join('')}
+          ${genres.length?'':'<span class="pill missing-genre">Missing Genre</span>'}
           <button class="edit-icon" type="button" title="Edit genres" aria-label="Edit genres" onclick="openGenreEditor(${i})">✎</button>
         </div>
       </td>
@@ -332,7 +340,7 @@ function render(){
   }).join(''):`<tr><td colspan="9" class="empty">No stations match your filters.</td></tr>`;
 }
 
-[search,genre,type,visibility,favorite].forEach(el=>{
+[search,genre,type,visibility,favorite,genreStatus].forEach(el=>{
   el.addEventListener(el===search?'input':'change',render);
 });
 
