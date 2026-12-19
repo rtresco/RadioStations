@@ -4267,7 +4267,7 @@
       "visible": true
     },
     {
-      "name": "93.7 KRKE - The Eighties Channel",
+      "name": "93.7 KRKE 80s Channel",
       "stream": "https://ffvnet1.net:8443/krke",
       "url": "https://www.kmrichards.com/KRKE/",
       "logo": "images/937KRKE.png",
@@ -4278,6 +4278,66 @@
         "Pop",
         "Rock"
       ],
+      "visible": true
+    },
+    {
+      "name": "RockHits 92.3",
+      "stream": "https://ice64.securenetsystems.net/WXRK",
+      "url": "https://923xrk.org",
+      "logo": "images/rockhits-92-3.png",
+      "favorite": false,
+      "type": "Internet",
+      "genres": [],
+      "visible": true
+    },
+    {
+      "name": "88.1 Indie",
+      "stream": "https://ice41.securenetsystems.net/KNTU",
+      "url": "https://881indie.com/",
+      "logo": "images/88-1-indie.png",
+      "favorite": false,
+      "type": "On Air",
+      "genres": [],
+      "visible": true
+    },
+    {
+      "name": "DC101",
+      "stream": "https://stream.revma.ihrhls.com/zc2525/hls.m3u8",
+      "url": "https://dc101.iheart.com/",
+      "logo": "images/dc101.png",
+      "favorite": false,
+      "type": "On Air",
+      "genres": [],
+      "visible": true
+    },
+    {
+      "name": "99 ROCK",
+      "stream": "https://18153.live.streamtheworld.com/WKSMFMAAC/HLS/playlist.m3u8",
+      "url": "https://www.wksm.com/",
+      "logo": "images/99-rock.png",
+      "favorite": false,
+      "type": "On Air",
+      "genres": [],
+      "visible": true
+    },
+    {
+      "name": "98 Rock Baltimore",
+      "stream": "https://26103.live.streamtheworld.com/WIYYFMAAC.aac",
+      "url": "https://www.98online.com/",
+      "logo": "images/98-rock-baltimore.png",
+      "favorite": false,
+      "type": "On Air",
+      "genres": [],
+      "visible": true
+    },
+    {
+      "name": "100.7 RDU",
+      "stream": "https://stream.revma.ihrhls.com/zc1645/hls.m3u8",
+      "url": "https://wrdu.iheart.com/",
+      "logo": "images/100-7-rdu.png",
+      "favorite": false,
+      "type": "On Air",
+      "genres": [],
       "visible": true
     }
   ]
