@@ -4287,7 +4287,12 @@
       "logo": "images/rockhits-92-3.png",
       "favorite": true,
       "type": "Internet",
-      "genres": [],
+      "genres": [
+        "Rock",
+        "Classic Rock",
+        "80s",
+        "90s"
+      ],
       "visible": true
     },
     {
@@ -4297,7 +4302,11 @@
       "logo": "images/88-1-indie.png",
       "favorite": true,
       "type": "On Air",
-      "genres": [],
+      "genres": [
+        "Alternative",
+        "Indie",
+        "Rock"
+      ],
       "visible": true
     },
     {
@@ -4307,7 +4316,12 @@
       "logo": "images/dc101.png",
       "favorite": true,
       "type": "On Air",
-      "genres": [],
+      "genres": [
+        "Alternative",
+        "Rock",
+        "90s",
+        "Grunge"
+      ],
       "visible": true
     },
     {
@@ -4317,7 +4331,12 @@
       "logo": "images/99-rock.png",
       "favorite": false,
       "type": "On Air",
-      "genres": [],
+      "genres": [
+        "Rock",
+        "Classic Rock",
+        "Alternative",
+        "Hard Rock"
+      ],
       "visible": true
     },
     {
@@ -4327,7 +4346,11 @@
       "logo": "images/98-rock-baltimore.png",
       "favorite": false,
       "type": "On Air",
-      "genres": [],
+      "genres": [
+        "Rock",
+        "Classic Rock",
+        "Alternative"
+      ],
       "visible": true
     },
     {
@@ -4337,7 +4360,13 @@
       "logo": "images/100-7-rdu.png",
       "favorite": true,
       "type": "On Air",
-      "genres": [],
+      "genres": [
+        "Rock",
+        "Alternative",
+        "90s",
+        "2000s",
+        "Classic Rock"
+      ],
       "visible": true
     }
   ]
