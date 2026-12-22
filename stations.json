@@ -4561,6 +4561,322 @@
         "Classic Rock"
       ],
       "visible": true
+    },
+    {
+      "name": "101.9 The Rocket",
+      "stream": "https://ice24.securenetsystems.net/WPNG",
+      "url": "https://broadcastsouth.com/1019-the-rocket-wpng/",
+      "logo": "",
+      "favorite": false,
+      "type": "Internet",
+      "genres": [
+        "Classic Rock",
+        "Rock"
+      ],
+      "visible": true
+    },
+    {
+      "name": "The Foundry 100.7",
+      "stream": "https://ice26.securenetsystems.net/WPCA",
+      "url": "https://www.waupacarocks.com/",
+      "logo": "",
+      "favorite": false,
+      "type": "Internet",
+      "genres": [
+        "Classic Rock",
+        "Hard Rock",
+        "Rock"
+      ],
+      "visible": true
+    },
+    {
+      "name": "KATT-FM",
+      "stream": "https://14553.live.streamtheworld.com/KATTFMAAC/HLS/playlist.m3u8",
+      "url": "https://www.katt.com/",
+      "logo": "",
+      "favorite": false,
+      "type": "Internet",
+      "genres": [
+        "Hard Rock",
+        "Metal",
+        "Rock"
+      ],
+      "visible": true
+    },
+    {
+      "name": "X101.5",
+      "stream": "https://stream.revma.ihrhls.com/zc665/hls.m3u8",
+      "url": "https://x1015.iheart.com/",
+      "logo": "",
+      "favorite": false,
+      "type": "Internet",
+      "genres": [
+        "Alternative",
+        "Rock"
+      ],
+      "visible": true
+    },
+    {
+      "name": "X93.7",
+      "stream": "https://ice24.securenetsystems.net/KKRX",
+      "url": "https://x937lawton.com/",
+      "logo": "",
+      "favorite": false,
+      "type": "Internet",
+      "genres": [
+        "Alternative",
+        "Rock"
+      ],
+      "visible": true
+    },
+    {
+      "name": "Indy 103.3",
+      "stream": "https://n39a-e2.revma.ihrhls.com/zc909/57_agnpv5ogbpvp02/playlist.m3u8",
+      "url": "https://indy1033.iheart.com/",
+      "logo": "",
+      "favorite": false,
+      "type": "Internet",
+      "genres": [
+        "Alternative",
+        "Rock"
+      ],
+      "visible": true
+    },
+    {
+      "name": "Sasquatch 92.1 FM",
+      "stream": "https://prod-54-81-217-150.amperwave.net/townsquare-wwpefmaac-ibc3?session-id=2e0480c4691921446594d6f82ee1d250",
+      "url": "https://squatchrocks.com/",
+      "logo": "",
+      "favorite": false,
+      "type": "Internet",
+      "genres": [
+        "Alternative",
+        "Hard Rock",
+        "Rock",
+        "90s",
+        "2000s"
+      ],
+      "visible": true
+    },
+    {
+      "name": "Z-97.5",
+      "stream": "https://prod-100-54-216-121.amperwave.net/saga-wzzpfmaac-ibc2?session-id=a2ef7b03bff44892c291a7e32113966e",
+      "url": "https://z975.com/",
+      "logo": "",
+      "favorite": false,
+      "type": "Internet",
+      "genres": [
+        "Classic Rock",
+        "Rock"
+      ],
+      "visible": true
+    },
+    {
+      "name": "The Valley 102.9",
+      "stream": "https://ice24.securenetsystems.net/KGKGAM",
+      "url": "https://heartoftherockiesradio.com/",
+      "logo": "",
+      "favorite": false,
+      "type": "Internet",
+      "genres": [
+        "Classic Hits",
+        "70s",
+        "80s",
+        "Rock"
+      ],
+      "visible": true
+    },
+    {
+      "name": "101.5 BIG FM",
+      "stream": "https://prod-35-153-201-21.amperwave.net/agmedia28-kgfmfmaac-hlsc3.m3u8",
+      "url": "https://www.1015bigfm.com/",
+      "logo": "",
+      "favorite": false,
+      "type": "Internet",
+      "genres": [],
+      "visible": true
+    },
+    {
+      "name": "The Zone @ 91-3",
+      "stream": "https://icy.jpbgdigital.com/CJZN.aac?device_id=cookie:38ecca9e-f268-11f1-83cc-c624ebded30d",
+      "url": "https://www.thezone.fm/",
+      "logo": "",
+      "favorite": false,
+      "type": "Internet",
+      "genres": [
+        "Alternative",
+        "Indie",
+        "New Wave",
+        "Rock"
+      ],
+      "visible": true
+    },
+    {
+      "name": "Sunny 93.3",
+      "stream": "http://gemini.shoutca.st:8047/stream",
+      "url": "http://mysunnyradio.com/",
+      "logo": "",
+      "favorite": false,
+      "type": "Internet",
+      "genres": [
+        "Pop",
+        "Soft Rock"
+      ],
+      "visible": true
+    },
+    {
+      "name": "106.7 The Rock Farm",
+      "stream": "https://ice42.securenetsystems.net/KYTZ",
+      "url": "https://rockfarm1067.com/",
+      "logo": "",
+      "favorite": false,
+      "type": "Internet",
+      "genres": [],
+      "visible": true
+    },
+    {
+      "name": "100.3 The Q",
+      "stream": "https://icy.jpbgdigital.com/CKKQ.aac?device_id=cookie:89933098-e618-11f1-8f48-26bb04d526f0",
+      "url": "https://www.theq.fm/",
+      "logo": "",
+      "favorite": false,
+      "type": "Internet",
+      "genres": [
+        "Rock"
+      ],
+      "visible": true
+    },
+    {
+      "name": "Q 106.1",
+      "stream": "https://prod-98-82-2-45.amperwave.net/adamsradio-wqtlfmaac-ibc1",
+      "url": "https://www.q106rock.com/",
+      "logo": "",
+      "favorite": false,
+      "type": "Internet",
+      "genres": [
+        "Classic Rock",
+        "Rock"
+      ],
+      "visible": true
+    },
+    {
+      "name": "WRHQ Q105.3 Quality Rock",
+      "stream": "https://crystalout.surfernetwork.com:8001/WRHQ_MP3",
+      "url": "https://wrhq.com/",
+      "logo": "",
+      "favorite": false,
+      "type": "Internet",
+      "genres": [
+        "Alternative",
+        "Indie",
+        "Americana",
+        "Rock"
+      ],
+      "visible": true
+    },
+    {
+      "name": "93.3 The Planet",
+      "stream": "https://prod-3-94-184-183.amperwave.net/audacy-wtptfmaac-hlsc.m3u8",
+      "url": "https://www.audacy.com/933theplanetrocks",
+      "logo": "",
+      "favorite": false,
+      "type": "Internet",
+      "genres": [],
+      "visible": true
+    },
+    {
+      "name": "Big 94.5 Phoenix",
+      "stream": "https://live.amperwave.net/manifest/audacy-koolfmaac-hlsc.m3u8",
+      "url": "https://www.audacy.com/big945phoenix",
+      "logo": "",
+      "favorite": false,
+      "type": "Internet",
+      "genres": [],
+      "visible": true
+    },
+    {
+      "name": "Rock 92",
+      "stream": "https://dbc.streamguys1.com/wkrr-fm.aac",
+      "url": "https://www.rock92.com/",
+      "logo": "",
+      "favorite": false,
+      "type": "Internet",
+      "genres": [
+        "Classic Rock",
+        "Rock"
+      ],
+      "visible": true
+    },
+    {
+      "name": "99.3 • 103.7 WZXR FM",
+      "stream": "https://17813.live.streamtheworld.com/WZXRFMAAC.aac",
+      "url": "https://www.wzxr.com/",
+      "logo": "",
+      "favorite": false,
+      "type": "Internet",
+      "genres": [
+        "Rock"
+      ],
+      "visible": true
+    },
+    {
+      "name": "95.1 ZZO",
+      "stream": "https://n06a-e2.revma.ihrhls.com/zc1977/6_14aqrrro68nkr02/playlist.m3u8",
+      "url": "https://951zzo.iheart.com/",
+      "logo": "",
+      "favorite": false,
+      "type": "Internet",
+      "genres": [
+        "Hard Rock",
+        "Rock"
+      ],
+      "visible": true
+    },
+    {
+      "name": "Eagle 106.3",
+      "stream": "https://prod-44-197-193-82.amperwave.net/townsquare-kyglfmaac-ibc3",
+      "url": "https://kygl.com/",
+      "logo": "",
+      "favorite": false,
+      "type": "Internet",
+      "genres": [
+        "Classic Rock",
+        "Rock"
+      ],
+      "visible": true
+    },
+    {
+      "name": "Rock It 100.5",
+      "stream": "https://ice42.securenetsystems.net/WHHZ",
+      "url": "https://www.rockit1005.com/",
+      "logo": "",
+      "favorite": false,
+      "type": "Internet",
+      "genres": [],
+      "visible": true
+    },
+    {
+      "name": "Rock 93.3",
+      "stream": "https://ice64.securenetsystems.net/WVLD",
+      "url": "https://933rocks.com/",
+      "logo": "",
+      "favorite": false,
+      "type": "Internet",
+      "genres": [],
+      "visible": true
+    },
+    {
+      "name": "94.3 The Shark",
+      "stream": "https://29308.live.streamtheworld.com/WWSKFM.mp3",
+      "url": "https://www.943theshark.com/",
+      "logo": "",
+      "favorite": false,
+      "type": "Internet",
+      "genres": [
+        "Hard Rock",
+        "Rock"
+      ],
+      "visible": true
     }
   ]
 }
