@@ -4419,7 +4419,7 @@
     },
     {
       "name": "Radio 104.1 WMRQ",
-      "stream": "https://stream-02.surfernetwork.com/420cc782a30tv",
+      "stream": "https://crystalout.surfernetwork.com:8001/WMRQ_MP3",
       "url": "https://www.radio1041.com/",
       "logo": "images/1041WMRQ.png",
       "favorite": true,
