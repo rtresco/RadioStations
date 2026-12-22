@@ -2127,15 +2127,14 @@
       "stream": "https://stream-176.zeno.fm/vtvmvsb746ztv",
       "url": "https://novosuivos.wixsite.com/supergrungeradio",
       "logo": "images/supergrunge-radio.png",
-      "favorite": true,
+      "favorite": false,
       "type": "Internet",
       "genres": [
         "Grunge",
         "Alternative",
         "Rock"
       ],
-      "visible": true,
-      "favoriteOrder": 1
+      "visible": true
     },
     {
       "name": "Grunge/The 90s",
