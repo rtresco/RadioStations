@@ -4931,7 +4931,10 @@
       "logo": "images/rock-93-3.png",
       "favorite": true,
       "type": "Internet",
-      "genres": [],
+      "genres": [
+        "Classic Rock",
+        "Rock"
+      ],
       "visible": true,
       "favoriteOrder": 59
     },
