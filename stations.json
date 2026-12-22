@@ -4452,14 +4452,13 @@
       "stream": "https://live.amperwave.net/manifest/audacy-knddfmaac-hlsc.m3u8",
       "url": "https://www.audacy.com/1077theend",
       "logo": "images/1077TheEnd.png",
-      "favorite": true,
+      "favorite": false,
       "type": "On Air",
       "genres": [
         "Rock",
         "Alternative"
       ],
-      "visible": true,
-      "favoriteOrder": 41
+      "visible": true
     },
     {
       "name": "Radio 104.1 WMRQ",
