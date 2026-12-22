@@ -4753,7 +4753,14 @@
       "logo": "images/101-5-big-fm.png",
       "favorite": true,
       "type": "Internet",
-      "genres": [],
+      "genres": [
+        "70s",
+        "80s",
+        "90s",
+        "Classic Hits",
+        "Pop",
+        "Rock"
+      ],
       "visible": true,
       "favoriteOrder": 54
     },
