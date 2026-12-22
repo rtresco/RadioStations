@@ -4505,7 +4505,7 @@
     },
     {
       "name": "93.7 KRKE 80s Channel",
-      "stream": "https://ffvnet1.net:8443/krke",
+      "stream": "https://ffvnet1.net:8443/1kHzTone",
       "url": "https://www.kmrichards.com/KRKE/",
       "logo": "images/937KRKE.png",
       "favorite": true,
