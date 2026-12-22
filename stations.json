@@ -4567,7 +4567,7 @@
       "stream": "https://ice24.securenetsystems.net/WPNG",
       "url": "https://broadcastsouth.com/1019-the-rocket-wpng/",
       "logo": "images/101-9-the-rocket.png",
-      "favorite": false,
+      "favorite": true,
       "type": "Internet",
       "genres": [
         "Classic Rock",
@@ -4580,7 +4580,7 @@
       "stream": "https://ice26.securenetsystems.net/WPCA",
       "url": "https://www.waupacarocks.com/",
       "logo": "images/the-foundry-100-7.png",
-      "favorite": false,
+      "favorite": true,
       "type": "Internet",
       "genres": [
         "Classic Rock",
@@ -4608,7 +4608,7 @@
       "stream": "https://stream.revma.ihrhls.com/zc665/hls.m3u8",
       "url": "https://x1015.iheart.com/",
       "logo": "images/x101-5.png",
-      "favorite": false,
+      "favorite": true,
       "type": "Internet",
       "genres": [
         "Alternative",
@@ -4621,7 +4621,7 @@
       "stream": "https://ice24.securenetsystems.net/KKRX",
       "url": "https://x937lawton.com/",
       "logo": "images/x93-7.png",
-      "favorite": false,
+      "favorite": true,
       "type": "Internet",
       "genres": [
         "Alternative",
@@ -4634,7 +4634,7 @@
       "stream": "https://n39a-e2.revma.ihrhls.com/zc909/57_agnpv5ogbpvp02/playlist.m3u8",
       "url": "https://indy1033.iheart.com/",
       "logo": "images/indy-103-3.png",
-      "favorite": false,
+      "favorite": true,
       "type": "Internet",
       "genres": [
         "Alternative",
@@ -4647,7 +4647,7 @@
       "stream": "https://prod-54-81-217-150.amperwave.net/townsquare-wwpefmaac-ibc3?session-id=2e0480c4691921446594d6f82ee1d250",
       "url": "https://squatchrocks.com/",
       "logo": "images/sasquatch-92-1-fm.png",
-      "favorite": false,
+      "favorite": true,
       "type": "Internet",
       "genres": [
         "Alternative",
@@ -4663,7 +4663,7 @@
       "stream": "https://prod-100-54-216-121.amperwave.net/saga-wzzpfmaac-ibc2?session-id=a2ef7b03bff44892c291a7e32113966e",
       "url": "https://z975.com/",
       "logo": "images/z-97-5.png",
-      "favorite": false,
+      "favorite": true,
       "type": "Internet",
       "genres": [
         "Classic Rock",
@@ -4676,7 +4676,7 @@
       "stream": "https://ice24.securenetsystems.net/KGKGAM",
       "url": "https://heartoftherockiesradio.com/",
       "logo": "images/the-valley-102-9.png",
-      "favorite": false,
+      "favorite": true,
       "type": "Internet",
       "genres": [
         "Classic Hits",
@@ -4691,7 +4691,7 @@
       "stream": "https://prod-35-153-201-21.amperwave.net/agmedia28-kgfmfmaac-hlsc3.m3u8",
       "url": "https://www.1015bigfm.com/",
       "logo": "images/101-5-big-fm.png",
-      "favorite": false,
+      "favorite": true,
       "type": "Internet",
       "genres": [],
       "visible": true
@@ -4729,7 +4729,7 @@
       "stream": "https://ice42.securenetsystems.net/KYTZ",
       "url": "https://rockfarm1067.com/",
       "logo": "images/106-7-the-rock-farm.png",
-      "favorite": false,
+      "favorite": true,
       "type": "Internet",
       "genres": [],
       "visible": true
@@ -4751,7 +4751,7 @@
       "stream": "https://prod-98-82-2-45.amperwave.net/adamsradio-wqtlfmaac-ibc1",
       "url": "https://www.q106rock.com/",
       "logo": "images/q-106-1.png",
-      "favorite": false,
+      "favorite": true,
       "type": "Internet",
       "genres": [
         "Classic Rock",
@@ -4764,7 +4764,7 @@
       "stream": "https://crystalout.surfernetwork.com:8001/WRHQ_MP3",
       "url": "https://wrhq.com/",
       "logo": "images/wrhq-q105-3-quality-rock.png",
-      "favorite": false,
+      "favorite": true,
       "type": "Internet",
       "genres": [
         "Alternative",
@@ -4850,7 +4850,7 @@
       "stream": "https://ice42.securenetsystems.net/WHHZ",
       "url": "https://www.rockit1005.com/",
       "logo": "images/rock-it-100-5.png",
-      "favorite": false,
+      "favorite": true,
       "type": "Internet",
       "genres": [],
       "visible": true
@@ -4860,7 +4860,7 @@
       "stream": "https://ice64.securenetsystems.net/WVLD",
       "url": "https://933rocks.com/",
       "logo": "images/rock-93-3.png",
-      "favorite": false,
+      "favorite": true,
       "type": "Internet",
       "genres": [],
       "visible": true
@@ -4870,7 +4870,7 @@
       "stream": "https://29308.live.streamtheworld.com/WWSKFM.mp3",
       "url": "https://www.943theshark.com/",
       "logo": "images/94-3-the-shark.png",
-      "favorite": false,
+      "favorite": true,
       "type": "Internet",
       "genres": [
         "Hard Rock",
