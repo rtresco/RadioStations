@@ -4916,7 +4916,11 @@
       "logo": "images/rock-it-100-5.png",
       "favorite": true,
       "type": "Internet",
-      "genres": [],
+      "genres": [
+        "Alternative",
+        "Hard Rock",
+        "Rock"
+      ],
       "visible": true,
       "favoriteOrder": 44
     },
