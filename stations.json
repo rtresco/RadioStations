@@ -439,7 +439,8 @@
       "genres": [
         "Country"
       ],
-      "visible": true
+      "visible": true,
+      "favoriteOrder": 61
     },
     {
       "name": "National",
@@ -1983,7 +1984,8 @@
         "Alternative",
         "Rock"
       ],
-      "visible": true
+      "visible": true,
+      "favoriteOrder": 4
     },
     {
       "name": "Big R Grunge FM",
@@ -2012,7 +2014,8 @@
         "Alternative",
         "Rock"
       ],
-      "visible": true
+      "visible": true,
+      "favoriteOrder": 0
     },
     {
       "name": "LiSTNR Grunge",
@@ -2026,7 +2029,8 @@
         "Alternative",
         "Rock"
       ],
-      "visible": true
+      "visible": true,
+      "favoriteOrder": 3
     },
     {
       "name": "Labgate Radio Alt Rock Grunge",
@@ -2044,7 +2048,8 @@
         "Alternative",
         "Rock"
       ],
-      "visible": true
+      "visible": true,
+      "favoriteOrder": 46
     },
     {
       "name": "Radio Sydney - Grunge",
@@ -2129,7 +2134,8 @@
         "Alternative",
         "Rock"
       ],
-      "visible": true
+      "visible": true,
+      "favoriteOrder": 1
     },
     {
       "name": "Grunge/The 90s",
@@ -2159,7 +2165,8 @@
         "Hair Metal",
         "Classic Hits"
       ],
-      "visible": true
+      "visible": true,
+      "favoriteOrder": 9
     },
     {
       "name": "The Big 80s Station",
@@ -2174,7 +2181,8 @@
         "Rock",
         "Classic Hits"
       ],
-      "visible": true
+      "visible": true,
+      "favoriteOrder": 11
     },
     {
       "name": "HITS 80s",
@@ -2202,7 +2210,8 @@
         "Rock",
         "Hard Rock"
       ],
-      "visible": true
+      "visible": true,
+      "favoriteOrder": 15
     },
     {
       "name": "AntyRadio Unplugged",
@@ -2231,7 +2240,8 @@
         "Metal",
         "Rock"
       ],
-      "visible": true
+      "visible": true,
+      "favoriteOrder": 16
     },
     {
       "name": "The Dump Radio ",
@@ -2265,7 +2275,8 @@
         "Punk",
         "Rock"
       ],
-      "visible": true
+      "visible": true,
+      "favoriteOrder": 38
     },
     {
       "name": "WYML 99.9",
@@ -2324,7 +2335,8 @@
         "Alternative",
         "Rock"
       ],
-      "visible": true
+      "visible": true,
+      "favoriteOrder": 5
     },
     {
       "name": "BFBS Edge",
@@ -2364,7 +2376,8 @@
         "Alternative",
         "Rock"
       ],
-      "visible": true
+      "visible": true,
+      "favoriteOrder": 20
     },
     {
       "name": "Big Dog 106",
@@ -2379,7 +2392,8 @@
         "Alternative",
         "Rock"
       ],
-      "visible": true
+      "visible": true,
+      "favoriteOrder": 23
     },
     {
       "name": "radio 2810 alternative",
@@ -2392,7 +2406,8 @@
         "Alternative",
         "Rock"
       ],
-      "visible": true
+      "visible": true,
+      "favoriteOrder": 39
     },
     {
       "name": "New Rock 102 One",
@@ -2610,7 +2625,8 @@
         "Hip-Hop/Rap",
         "Old School"
       ],
-      "visible": true
+      "visible": true,
+      "favoriteOrder": 66
     },
     {
       "name": "Hot 95.1",
@@ -2622,7 +2638,8 @@
       "genres": [
         "Hip-Hop/Rap"
       ],
-      "visible": true
+      "visible": true,
+      "favoriteOrder": 67
     },
     {
       "name": "Old School 104.7",
@@ -2634,7 +2651,8 @@
       "genres": [
         "Hip-Hop/Rap"
       ],
-      "visible": true
+      "visible": true,
+      "favoriteOrder": 68
     },
     {
       "name": "ALT 103.7",
@@ -2660,7 +2678,8 @@
         "Rock",
         "Classic Rock"
       ],
-      "visible": true
+      "visible": true,
+      "favoriteOrder": 24
     },
     {
       "name": "Rock 103",
@@ -2673,7 +2692,8 @@
         "Rock",
         "Classic Rock"
       ],
-      "visible": true
+      "visible": true,
+      "favoriteOrder": 25
     },
     {
       "name": "The Whale 99.1",
@@ -2729,7 +2749,8 @@
         "Indie",
         "Rock"
       ],
-      "visible": true
+      "visible": true,
+      "favoriteOrder": 36
     },
     {
       "name": "Z-104.5 THE EDGE",
@@ -2784,7 +2805,8 @@
         "Pop",
         "Rock"
       ],
-      "visible": true
+      "visible": true,
+      "favoriteOrder": 60
     },
     {
       "name": "94.3 The GOAT",
@@ -2852,7 +2874,8 @@
       "genres": [
         "Rock"
       ],
-      "visible": true
+      "visible": true,
+      "favoriteOrder": 56
     },
     {
       "name": "107dot5",
@@ -2865,7 +2888,8 @@
         "Alternative",
         "Rock"
       ],
-      "visible": true
+      "visible": true,
+      "favoriteOrder": 37
     },
     {
       "name": "94.7/102.9 The Beast",
@@ -3030,7 +3054,8 @@
         "Alternative",
         "Rock"
       ],
-      "visible": true
+      "visible": true,
+      "favoriteOrder": 31
     },
     {
       "name": "KROQ",
@@ -3145,7 +3170,8 @@
         "Pop",
         "Dance"
       ],
-      "visible": true
+      "visible": true,
+      "favoriteOrder": 7
     },
     {
       "name": "DARE FM",
@@ -3302,7 +3328,8 @@
       "genres": [
         "Rock"
       ],
-      "visible": true
+      "visible": true,
+      "favoriteOrder": 49
     },
     {
       "name": "Outlaw Radio",
@@ -3315,7 +3342,8 @@
         "Country",
         "Country Rock"
       ],
-      "visible": true
+      "visible": true,
+      "favoriteOrder": 65
     },
     {
       "name": "89FM A Radio Rock",
@@ -3414,7 +3442,8 @@
       "genres": [
         "80s"
       ],
-      "visible": true
+      "visible": true,
+      "favoriteOrder": 12
     },
     {
       "name": "FluxFM 90s",
@@ -3465,7 +3494,8 @@
         "Pop",
         "Rock"
       ],
-      "visible": true
+      "visible": true,
+      "favoriteOrder": 13
     },
     {
       "name": "RPR1 Rock",
@@ -3477,7 +3507,8 @@
       "genres": [
         "Rock"
       ],
-      "visible": true
+      "visible": true,
+      "favoriteOrder": 50
     },
     {
       "name": "RPR1 Heavy Metal",
@@ -3541,7 +3572,8 @@
         "Classic Rock",
         "Rock"
       ],
-      "visible": true
+      "visible": true,
+      "favoriteOrder": 34
     },
     {
       "name": "THE GUMP 104.9FM",
@@ -3630,7 +3662,8 @@
         "80s",
         "90s"
       ],
-      "visible": true
+      "visible": true,
+      "favoriteOrder": 64
     },
     {
       "name": "Rock Rage Radio",
@@ -3659,7 +3692,8 @@
         "Alternative",
         "Rock"
       ],
-      "visible": true
+      "visible": true,
+      "favoriteOrder": 2
     },
     {
       "name": "LITT Rock",
@@ -3779,7 +3813,8 @@
         "90s",
         "Rock"
       ],
-      "visible": true
+      "visible": true,
+      "favoriteOrder": 43
     },
     {
       "name": "KIX FM",
@@ -3871,7 +3906,8 @@
       "genres": [
         "Rock"
       ],
-      "visible": true
+      "visible": true,
+      "favoriteOrder": 52
     },
     {
       "name": "HD-R.NET The 80s",
@@ -3908,7 +3944,8 @@
       "genres": [
         "Country"
       ],
-      "visible": true
+      "visible": true,
+      "favoriteOrder": 63
     },
     {
       "name": "HD-R.NET Party Mix",
@@ -3921,7 +3958,8 @@
         "Dance",
         "Disco"
       ],
-      "visible": true
+      "visible": true,
+      "favoriteOrder": 6
     },
     {
       "name": "Z103.3 Real Rock",
@@ -4034,7 +4072,8 @@
         "New Wave",
         "Rock"
       ],
-      "visible": true
+      "visible": true,
+      "favoriteOrder": 17
     },
     {
       "name": "107.3 Alternative Cleveland",
@@ -4185,7 +4224,8 @@
         "Grunge",
         "Rock"
       ],
-      "visible": true
+      "visible": true,
+      "favoriteOrder": 45
     },
     {
       "name": "The Vibe",
@@ -4323,7 +4363,8 @@
       "genres": [
         "80s"
       ],
-      "visible": true
+      "visible": true,
+      "favoriteOrder": 8
     },
     {
       "name": "The Lynx Classic Rock",
@@ -4336,7 +4377,8 @@
         "Classic Rock",
         "Rock"
       ],
-      "visible": true
+      "visible": true,
+      "favoriteOrder": 47
     },
     {
       "name": "The Lynx Country Classics",
@@ -4348,7 +4390,8 @@
       "genres": [
         "Country"
       ],
-      "visible": true
+      "visible": true,
+      "favoriteOrder": 62
     },
     {
       "name": "KNAC FM",
@@ -4388,7 +4431,8 @@
         "Rock",
         "Classic Rock"
       ],
-      "visible": true
+      "visible": true,
+      "favoriteOrder": 55
     },
     {
       "name": "94 HJY",
@@ -4402,7 +4446,8 @@
         "Hard Rock",
         "Rock"
       ],
-      "visible": true
+      "visible": true,
+      "favoriteOrder": 33
     },
     {
       "name": "107.7 The End",
@@ -4415,7 +4460,8 @@
         "Rock",
         "Alternative"
       ],
-      "visible": true
+      "visible": true,
+      "favoriteOrder": 41
     },
     {
       "name": "Radio 104.1 WMRQ",
@@ -4428,7 +4474,8 @@
         "Rock",
         "Alternative"
       ],
-      "visible": true
+      "visible": true,
+      "favoriteOrder": 40
     },
     {
       "name": "97.5 RadioX",
@@ -4442,7 +4489,8 @@
         "Alternative",
         "Rock"
       ],
-      "visible": true
+      "visible": true,
+      "favoriteOrder": 22
     },
     {
       "name": "Eagle 98.1",
@@ -4455,7 +4503,8 @@
         "Classic Rock",
         "Rock"
       ],
-      "visible": true
+      "visible": true,
+      "favoriteOrder": 30
     },
     {
       "name": "93.7 KRKE 80s Channel",
@@ -4470,7 +4519,8 @@
         "Rock",
         "New Wave"
       ],
-      "visible": true
+      "visible": true,
+      "favoriteOrder": 10
     },
     {
       "name": "RockHits 92.3",
@@ -4485,7 +4535,8 @@
         "80s",
         "90s"
       ],
-      "visible": true
+      "visible": true,
+      "favoriteOrder": 32
     },
     {
       "name": "88.1 Indie",
@@ -4499,7 +4550,8 @@
         "Indie",
         "Rock"
       ],
-      "visible": true
+      "visible": true,
+      "favoriteOrder": 19
     },
     {
       "name": "DC101",
@@ -4514,7 +4566,8 @@
         "90s",
         "Grunge"
       ],
-      "visible": true
+      "visible": true,
+      "favoriteOrder": 26
     },
     {
       "name": "99 ROCK",
@@ -4560,7 +4613,8 @@
         "2000s",
         "Classic Rock"
       ],
-      "visible": true
+      "visible": true,
+      "favoriteOrder": 35
     },
     {
       "name": "101.9 The Rocket",
@@ -4573,7 +4627,8 @@
         "Classic Rock",
         "Rock"
       ],
-      "visible": true
+      "visible": true,
+      "favoriteOrder": 21
     },
     {
       "name": "The Foundry 100.7",
@@ -4587,7 +4642,8 @@
         "Hard Rock",
         "Rock"
       ],
-      "visible": true
+      "visible": true,
+      "favoriteOrder": 27
     },
     {
       "name": "KATT-FM",
@@ -4614,7 +4670,8 @@
         "Alternative",
         "Rock"
       ],
-      "visible": true
+      "visible": true,
+      "favoriteOrder": 28
     },
     {
       "name": "X93.7",
@@ -4627,7 +4684,8 @@
         "Alternative",
         "Rock"
       ],
-      "visible": true
+      "visible": true,
+      "favoriteOrder": 29
     },
     {
       "name": "Indy 103.3",
@@ -4640,7 +4698,8 @@
         "Alternative",
         "Rock"
       ],
-      "visible": true
+      "visible": true,
+      "favoriteOrder": 18
     },
     {
       "name": "Sasquatch 92.1 FM",
@@ -4656,7 +4715,8 @@
         "90s",
         "2000s"
       ],
-      "visible": true
+      "visible": true,
+      "favoriteOrder": 42
     },
     {
       "name": "Z-97.5",
@@ -4669,7 +4729,8 @@
         "Classic Rock",
         "Rock"
       ],
-      "visible": true
+      "visible": true,
+      "favoriteOrder": 48
     },
     {
       "name": "The Valley 102.9",
@@ -4684,7 +4745,8 @@
         "80s",
         "Rock"
       ],
-      "visible": true
+      "visible": true,
+      "favoriteOrder": 14
     },
     {
       "name": "101.5 BIG FM",
@@ -4694,7 +4756,8 @@
       "favorite": true,
       "type": "Internet",
       "genres": [],
-      "visible": true
+      "visible": true,
+      "favoriteOrder": 54
     },
     {
       "name": "The Zone @ 91-3",
@@ -4732,7 +4795,8 @@
       "favorite": true,
       "type": "Internet",
       "genres": [],
-      "visible": true
+      "visible": true,
+      "favoriteOrder": 53
     },
     {
       "name": "100.3 The Q",
@@ -4757,7 +4821,8 @@
         "Classic Rock",
         "Rock"
       ],
-      "visible": true
+      "visible": true,
+      "favoriteOrder": 51
     },
     {
       "name": "WRHQ Q105.3 Quality Rock",
@@ -4772,7 +4837,8 @@
         "Americana",
         "Rock"
       ],
-      "visible": true
+      "visible": true,
+      "favoriteOrder": 57
     },
     {
       "name": "93.3 The Planet",
@@ -4853,7 +4919,8 @@
       "favorite": true,
       "type": "Internet",
       "genres": [],
-      "visible": true
+      "visible": true,
+      "favoriteOrder": 44
     },
     {
       "name": "Rock 93.3",
@@ -4863,7 +4930,8 @@
       "favorite": true,
       "type": "Internet",
       "genres": [],
-      "visible": true
+      "visible": true,
+      "favoriteOrder": 59
     },
     {
       "name": "94.3 The Shark",
@@ -4876,7 +4944,8 @@
         "Hard Rock",
         "Rock"
       ],
-      "visible": true
+      "visible": true,
+      "favoriteOrder": 58
     }
   ]
 }
